@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f2f2f2;
+}
+
+header {
+    background: #1654a0;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 10px;
+    background: #ddd;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #0b1b17;
+    font-weight: bold;
+}
+
+main {
+    width: 80%;
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #3253b8;
+    color: white;
+    padding: 10px;
+    margin-top: 200px;
+}

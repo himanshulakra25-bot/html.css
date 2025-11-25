@@ -1,0 +1,46 @@
+
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #eff1f1;
+}
+
+header {
+    background: #2748aa;
+    color: rgb(254, 254, 254);
+    text-align: center;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    background: #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #161118;
+    font-weight: bold;
+}
+
+main {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgb(244, 243, 243);
+}
+
+footer {
+    text-align: center;
+    background: #1c22a2;
+    color: white;
+    padding: 10px;
+    margin-top: 200px;
+}
